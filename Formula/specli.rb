@@ -1,28 +1,28 @@
 class Specli < Formula
   desc "Browser viewer/editor for spec-driven design artifacts"
   homepage "https://spec.li"
-  version "0.8.0"
+  version "0.8.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/getspecli/specli/releases/download/v0.8.0/specli_v0.8.0_darwin_arm64.tar.gz"
-      sha256 "3c7b753912ae3c24152ad3f89f2586063517a3a163b65079541bd96844384346"
+      url "https://github.com/getspecli/specli/releases/download/v0.8.1/specli_v0.8.1_darwin_arm64.tar.gz"
+      sha256 "385d91c38b9613e3f19cf313769f67daf0b32fd73c4b412afdc349094ad05175"
     end
     on_intel do
-      url "https://github.com/getspecli/specli/releases/download/v0.8.0/specli_v0.8.0_darwin_amd64.tar.gz"
-      sha256 "c050a2a462ce288ca9e3e710d63684b5cdefee4e77849d0b19527bf13aa74aa1"
+      url "https://github.com/getspecli/specli/releases/download/v0.8.1/specli_v0.8.1_darwin_amd64.tar.gz"
+      sha256 "734f77982303bc990442eb3b6d2182b78e7db7eb28e2286db8ebb0e124e81519"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/getspecli/specli/releases/download/v0.8.0/specli_v0.8.0_linux_arm64.tar.gz"
-      sha256 "77a37abd850fd6d5f967fc74c2b73e6fa04d98ed46d3ca24afa887176e0d5445"
+      url "https://github.com/getspecli/specli/releases/download/v0.8.1/specli_v0.8.1_linux_arm64.tar.gz"
+      sha256 "0afc8e8da1701a52b9b798fe8186f6442d32c8a042a0c3ee58c25a03766c4d6a"
     end
     on_intel do
-      url "https://github.com/getspecli/specli/releases/download/v0.8.0/specli_v0.8.0_linux_amd64.tar.gz"
-      sha256 "505d8ad32b21eed16255fe485c1aaa54aacad691ae5f4a59a8b8d434a5a298f9"
+      url "https://github.com/getspecli/specli/releases/download/v0.8.1/specli_v0.8.1_linux_amd64.tar.gz"
+      sha256 "19f2187e998b3ba70f3c4696a55b2e08f4a040a3dd85a085e27e756a6b23e6fc"
     end
   end
 
